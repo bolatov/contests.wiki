@@ -1,7 +1,7 @@
 # Домашнее задание 4
 (постарайтесь решить без циклов и условий)
 
-* ~~2. Сумма <https://acmp.ru/?main=task&id_task=2>~~
+* ~~2. [Сумма](https://acmp.ru/?main=task&id_task=2)~~
 * ~~554. Пицца <https://acmp.ru/?main=task&id_task=554>~~
 * 328. Точки на костях Домино <https://acmp.ru/?main=task&id_task=328>
 * ~~528. Замок <https://acmp.ru/?main=task&id_task=528>~~
