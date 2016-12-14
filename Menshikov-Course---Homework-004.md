@@ -8,4 +8,4 @@
 * ~~630D. Шестиугольники! <http://codeforces.com/problemset/problem/630/D>~~
 * ~~630C. Счастливые номера <http://codeforces.com/problemset/problem/630/C>~~
 * ~~630A. Опять двадцать пять! <http://codeforces.com/problemset/problem/630/A>~~
-* 630L. Взлом кода <http://codeforces.com/problemset/problem/630/L>
+* ~~630L. Взлом кода <http://codeforces.com/problemset/problem/630/L>~~
