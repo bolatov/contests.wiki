@@ -6,6 +6,6 @@
 * ~~[819. Зоопарк (Вологодская область, муниципальный этап 2007-2008, 11 класс)](http://atpp.vstu.edu.ru/cgi-bin/arh_problems.pl?id_prb=819)~~
 * ~~[630F. Подбор кадров](http://codeforces.com/problemset/problem/630/F)~~
 * ~~[630H. Скамейки](http://codeforces.com/problemset/problem/630/H)~~
-* [630I. Автостоянка](http://codeforces.com/problemset/problem/630/I)
+* ~~[630I. Автостоянка](http://codeforces.com/problemset/problem/630/I)~~
 
 [Ссылка на соответствующий материал](https://youtu.be/jNNqLWx65Q8)
